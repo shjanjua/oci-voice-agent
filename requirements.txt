@@ -1,0 +1,5 @@
+livekit-agents[openai,silero]~=1.5
+python-dotenv
+oci>=2.164
+oci-ai-speech-realtime>=2.2
+websockets>=12
